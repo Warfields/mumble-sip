@@ -44,7 +44,7 @@ SIP-to-Mumble audio bridge. Receives inbound SIP calls and routes bidirectional 
 ### Workspace Layout
 
 - **Root crate (`mumble-sip`)** - Main application
-- **`pjsip-sys/`** - FFI bindings subcrate. Builds pjproject v2.16 from a git submodule (`pjsip-sys/pjproject/`), generates Rust bindings via bindgen. The `build.rs` handles configure, make, library linking, and binding generation.
+- **`pjsip-sys/`** - FFI bindings subcrate. Builds pjproject v2.18 from a git submodule (`pjsip-sys/pjproject/`), generates Rust bindings via bindgen. The `build.rs` handles configure, make, library linking, and binding generation.
 
 ### Threading Model
 
