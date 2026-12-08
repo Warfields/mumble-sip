@@ -5,4 +5,5 @@ edition = "2024"
 links = "pjsip"
 
 [build-dependencies]
-bindgen = "0.72"
+# prettyplease disabled: bindgen 0.73.2 pairs prettyplease 0.2 (syn 2) with syn 3, which fails to compile.
+bindgen = { version = "0.73", default-features = false, features = ["logging", "runtime"] }
